@@ -212,7 +212,7 @@
                     <!-- QR Code -->
                     <div style="text-align: center; margin: 2mm 0;">
                         <img t-if="doc.qr_code" t-attf-src="data:image/png;base64,{{doc.qr_code}}"
-                             style="width: 41mm; max-width: 41mm; height: auto;" alt="QR Code"/>
+                             style="width: 50mm; max-width: 50mm; height: auto;" alt="QR Code"/>
                     </div>
 
                     <!-- Coordinates if any, optional placeholder or anything -->
@@ -389,7 +389,8 @@
                 </div>
 
                 <div class="qr-section">
-                    <img t-if="doc.qr_code" t-attf-src="data:image/png;base64,{{doc.qr_code}}" alt="QR Code"/>
+                    <img t-if="doc.qr_code" t-attf-src="data:image/png;base64,{{doc.qr_code}}" alt="QR Code"
+style="width: 50mm; max-width: 50mm; height: auto;"/>
                 </div>
                 
                 <div class="coordinates">
